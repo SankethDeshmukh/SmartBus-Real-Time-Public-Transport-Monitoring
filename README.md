@@ -1,2 +1,2 @@
 # SmartBus-Real-Time-Public-Transport-Monitoring
-A real-time public transportation monitoring system designed to improve bus tracking, location visibility, and passenger convenience using ESP32, Firebase, and a modern web-based interface.
+A real-time public transportation monitoring system combining ESP32-based IoT hardware, React, Vite, Node.js, Firebase Realtime Database, and OpenStreetMap to provide live bus tracking, location monitoring, and improved passenger convenience.
