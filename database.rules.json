@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "buses": {
+      ".read": true,
+      "$busId": {
+        ".write": "auth != null && (auth.token.role === 'esp32_device' || auth.token.admin === true)",
+        ".validate": "newData.hasChildren(['latitude', 'longitude', 'speed', 'timestamp']) && newData.child('latitude').isNumber() && newData.child('latitude').val() >= -90 && newData.child('latitude').val() <= 90 && newData.child('longitude').isNumber() && newData.child('longitude').val() >= -180 && newData.child('longitude').val() <= 180 && newData.child('speed').isNumber() && newData.child('speed').val() >= 0 && newData.child('timestamp').isNumber()"
+      }
+    },
+    "routes": {
+      ".read": true,
+      ".write": "auth != null && auth.token.admin === true"
+    },
+    "telemetry_history": {
+      ".read": "auth != null && auth.token.admin === true",
+      ".write": "auth != null && (auth.token.role === 'esp32_device' || auth.token.admin === true)"
+    },
+    "alerts_history": {
+      ".read": "auth != null && auth.token.admin === true",
+      ".write": "auth != null && auth.token.admin === true"
+    },
+    "$other": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}
