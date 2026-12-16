@@ -203,8 +203,8 @@ The project received positive feedback from entrepreneurs regarding its problem 
 ## Author
 
 **Sanketh Deshmukh**
-
-GitHub: [https://github.com/SankethDeshmukh](https://github.com/SankethDeshmukh)
+**Pratik Shiralkar**
+**Yash Latukar**
 
 ---
 
